@@ -1,0 +1,266 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Suur raamistik – kollane taust nagu Figmas */
+.cv-layout-wrapper {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    background-color: #ffeb3b; 
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Vasak veerg (Valge kast, profiil ja kontaktid) */
+.cv-sidebar {
+    width: 32%;
+    background-color: #ffffff;
+    padding: 30px 20px;
+    border-right: 2px solid #e0e0e0;
+}
+
+.profile-image-container img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.sidebar-name {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+.sidebar-title {
+    font-size: 12px;
+    color: #d39e00;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.sidebar-desc {
+    font-size: 11px;
+    color: #555;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.sidebar-block {
+    margin-bottom: 22px;
+}
+
+.sidebar-block h3 {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #777;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 4px;
+    margin-bottom: 10px;
+}
+
+.sidebar-block p {
+    font-size: 11px;
+    color: #444;
+    margin-bottom: 5px;
+}
+
+.edu-item {
+    margin-bottom: 10px;
+}
+
+.edu-item h4 {
+    font-size: 12px;
+    color: #222;
+}
+
+.edu-school {
+    font-size: 10px;
+    color: #666;
+}
+
+.edu-text {
+    font-size: 10px;
+    color: #555;
+}
+
+/* Sildid (Tags) */
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    list-style: none;
+    margin-top: 6px;
+}
+
+.tag-list li {
+    background-color: #eaeaea;
+    padding: 3px 8px;
+    font-size: 10px;
+    border-radius: 4px;
+    color: #333;
+}
+
+.tag-list-outline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    list-style: none;
+}
+
+.tag-list-outline li {
+    border: 1px solid #ccc;
+    padding: 2px 7px;
+    font-size: 10px;
+    border-radius: 4px;
+    color: #333;
+}
+
+/* Parem veerg (Kollane taust, töökogemused) */
+.cv-main {
+    width: 68%;
+    padding: 30px;
+    position: relative;
+}
+
+.main-top-header {
+    background-color: #ffeb3b;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.main-heading {
+    font-size: 26px;
+    color: #111;
+}
+
+.main-subheading {
+    font-size: 12px;
+    color: #444;
+}
+
+.experience-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 11px;
+    color: #555;
+    font-weight: bold;
+}
+
+.section-category-title {
+    font-size: 11px;
+    letter-spacing: 1px;
+    color: #666;
+    margin-bottom: 12px;
+}
+
+.job-card {
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+}
+
+.job-card-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.job-date {
+    font-size: 11px;
+    color: #777;
+    min-width: 80px;
+}
+
+.job-title-area h4 {
+    font-size: 15px;
+    color: #111;
+}
+
+.company-name {
+    font-size: 12px;
+    color: #d39e00;
+    font-weight: bold;
+}
+
+.job-desc {
+    font-size: 12px;
+    color: #444;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.bottom-two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.bottom-box {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+}
+
+.bottom-box h3 {
+    font-size: 11px;
+    color: #666;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 4px;
+    margin-bottom: 8px;
+}
+
+.bottom-box ul {
+    padding-left: 14px;
+    font-size: 11px;
+    color: #444;
+    line-height: 1.4;
+}
+
+/* ==========================================
+   480px MOBIILIVAAKA KOHANDUS (Media Query)
+   ========================================== */
+@media screen and (max-width: 480px) {
+    body {
+        padding: 0;
+    }
+
+    .cv-layout-wrapper {
+        flex-direction: column; /* Teeb veerud mobiilil üksteise alla */
+        width: 100%;
+    }
+
+    .cv-sidebar, .cv-main {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .bottom-two-columns {
+        grid-template-columns: 1fr; /* Alumised kastid üheveeruliseks */
+    }
+
+    .job-card-header {
+        flex-direction: column;
+        gap: 4px;
+    }
+}
